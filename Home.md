@@ -2,6 +2,7 @@
 * Getting Started
 
 ### Functions
+* Operators
 * [[Standard Functions|Standard Functions]]
 * Custom Functions
 
