@@ -1,16 +1,16 @@
 The following mathematical functions are out of the box supported by Jace.NET:
-* sin
-* cos
-* asin
-* acos
-* tan
-* cot
-* atan
-* acot
+* sin: [sine](http://en.wikipedia.org/wiki/Sine)
+* cos: [cosine](http://en.wikipedia.org/wiki/Trigonometric_functions)
+* asin: arcsine
+* acos: arccosine
+* tan: [tangent](http://en.wikipedia.org/wiki/Trigonometric_functions)
+* cot: [cotangent](http://en.wikipedia.org/wiki/Trigonometric_functions)
+* atan: arctangent
+* acot: arccotangent
 * loge
 * log10
 * logn
-* sqrt
+* sqrt: [square root](http://en.wikipedia.org/wiki/Square_root)
 
 ### Examples
 **Calculating the sine of 90:**
