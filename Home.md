@@ -2,7 +2,7 @@
 * Getting Started
 
 ### Operations
-* Basic Operations
+* [[Basic Operations|Basic Operations]]
 * [[Standard Functions|Standard Functions]]
 * Custom Functions
 
