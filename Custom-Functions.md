@@ -1,0 +1,1 @@
+Support for custom functions will be added in a next version of Jace.NET in the near future.
