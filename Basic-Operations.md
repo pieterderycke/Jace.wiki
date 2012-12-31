@@ -1,0 +1,1 @@
+The following mathematical operations are supported by Jace.NET:
