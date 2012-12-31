@@ -1,8 +1,8 @@
 ### Introduction
 * Getting Started
 
-### Functions
-* Operators
+### Operators
+* Basic Operators
 * [[Standard Functions|Standard Functions]]
 * Custom Functions
 
