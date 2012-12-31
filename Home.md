@@ -4,7 +4,7 @@
 ### Operations
 * [[Basic Operations|Basic Operations]]
 * [[Standard Functions|Standard Functions]]
-* Custom Functions
+* [[Custom Functions|Custom Functions]]
 
 ### NuGet
 https://www.nuget.org/packages/Jace
