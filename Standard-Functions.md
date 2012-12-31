@@ -7,9 +7,9 @@ The following mathematical functions are out of the box supported by Jace.NET:
 * cot: [Cotangent](http://en.wikipedia.org/wiki/Trigonometric_functions)
 * atan: [Arctangent](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
 * acot: [Arccotangent](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
-* loge
-* log10
-* logn
+* loge: [Natural logarithm](http://en.wikipedia.org/wiki/Logarithm)
+* log10: [Common logarithm](http://en.wikipedia.org/wiki/Logarithm)
+* logn: [Logarithm](http://en.wikipedia.org/wiki/Logarithm)
 * sqrt: [Square root](http://en.wikipedia.org/wiki/Square_root)
 
 ### Examples
