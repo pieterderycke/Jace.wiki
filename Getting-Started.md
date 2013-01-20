@@ -8,6 +8,7 @@ The easiest way to start using Jace.NET in your project is to use NuGet. Right c
 
 To start using the Jace.NET calculation engine, create a new instance of the calculation engine class. This class can be used in a couple of ways.
 
+**Option 1:**
 To directly execute a given mathematical formula using the provided variables:
 ```csharp
 Dictionary<string, double> variables = new Dictionary<string, double>();
@@ -18,6 +19,7 @@ CalculationEngine engine = new CalculationEngine();
 double result = engine.Calculate("var1*var2", variables);
 ```
 
+**Option 2:**
 To build a .NET Func accepting a dictionary as input containing the values for each variable:
 ```csharp
 CalculationEngine engine = new CalculationEngine();
@@ -30,6 +32,7 @@ variables.Add("otherVariable", 4.2);
 double result = formula(variables);
 ```
 
+**Option 3:**
 To build a typed .NET Func:
 ```csharp
 CalculationEngine engine = new CalculationEngine();
