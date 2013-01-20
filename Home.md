@@ -1,5 +1,5 @@
 ### Introduction
-* Getting Started
+* [[Getting Started|Getting Started]]
 
 ### Operations
 * [[Basic Operations|Basic Operations]]
