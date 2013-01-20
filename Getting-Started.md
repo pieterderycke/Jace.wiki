@@ -7,3 +7,37 @@ Jace can execute formulas in two modes: in interpreted mode and in a dynamic com
 The easiest way to start using Jace.NET in your project is to use NuGet. Right click on your project in Visual Studio and choose “Manage NuGet Packages”. Jace can be used in all .NET, Windows Store, Windows Phone 7 and Windows Phone 8 applications.
 
 To start using the Jace.NET calculation engine, create a new instance of the calculation engine class. This class can be used in a couple of ways.
+
+To directly execute a given mathematical formula using the provided variables:
+```csharp
+Dictionary<string, double> variables = new Dictionary<string, double>();
+variables.Add("var1", 2.5);
+variables.Add("var2", 3.4);
+
+CalculationEngine engine = new CalculationEngine();
+double result = engine.Calculate("var1*var2", variables);
+```
+
+To build a .NET Func accepting a dictionary as input containing the values for each variable:
+```csharp
+CalculationEngine engine = new CalculationEngine();
+Func<Dictionary<string, double>, double> formula = engine.Build("var1+2/(3*otherVariable)");
+
+Dictionary<string, double> variables = new Dictionary<string, double>();
+variables.Add("var1", 2);
+variables.Add("otherVariable", 4.2);
+	
+double result = formula(variables);
+```
+
+To build a typed .NET Func:
+```csharp
+CalculationEngine engine = new CalculationEngine();
+Func<int, double, double> formula = (Func<int, double, double>)engine.Function("var1+2/(3*otherVariable)")
+	.Parameter("var1", DataType.Integer)
+    .Parameter("otherVariable", DataType.FloatingPoint)
+    .Result(DataType.FloatingPoint)
+    .Build();
+	
+double result = formula(2, 4.2);
+```
