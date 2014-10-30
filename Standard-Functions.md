@@ -11,6 +11,7 @@ The following mathematical functions are out of the box supported by Jace.NET:
 * log10: [Common logarithm](http://en.wikipedia.org/wiki/Logarithm)
 * logn: [Logarithm](http://en.wikipedia.org/wiki/Logarithm)
 * sqrt: [Square root](http://en.wikipedia.org/wiki/Square_root)
+* if
 
 ### Examples
 **Calculating the sine of 90:**
