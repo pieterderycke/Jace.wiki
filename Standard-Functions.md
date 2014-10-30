@@ -28,3 +28,12 @@ variables.Add("var2", 3.4);
 CalculationEngine engine = new CalculationEngine();
 double result = engine.Calculate("logn(var1, var2)", variables);
 ```
+**Conditional based logic:**
+```csharp
+Dictionary<string, double> variables = new Dictionary<string, double>();
+variables.Add("var1", 2.5);
+variables.Add("var2", 3.4);
+
+CalculationEngine engine = new CalculationEngine();
+double result = engine.Calculate("if(var1 < var2, 23, 8)", variables);
+```
