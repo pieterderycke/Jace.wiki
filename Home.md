@@ -3,6 +3,7 @@
 
 ### Operations
 * [[Basic Operations|Basic Operations]]
+* [[Boolean Operations|Boolean Operations]]
 * [[Standard Functions|Standard Functions]]
 * [[Custom Functions|Custom Functions]]
 
