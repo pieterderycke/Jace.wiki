@@ -1,16 +1,21 @@
 The following mathematical functions are out of the box supported by Jace.NET:
-* sin: [Sine](http://en.wikipedia.org/wiki/Sine)
-* cos: [Cosine](http://en.wikipedia.org/wiki/Trigonometric_functions)
-* asin: [Arcsine](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
-* acos: [Arccosine](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
-* tan: [Tangent](http://en.wikipedia.org/wiki/Trigonometric_functions)
-* cot: [Cotangent](http://en.wikipedia.org/wiki/Trigonometric_functions)
-* atan: [Arctangent](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
-* acot: [Arccotangent](http://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
-* loge: [Natural logarithm](http://en.wikipedia.org/wiki/Logarithm)
-* log10: [Common logarithm](http://en.wikipedia.org/wiki/Logarithm)
-* logn: [Logarithm](http://en.wikipedia.org/wiki/Logarithm)
-* sqrt: [Square root](http://en.wikipedia.org/wiki/Square_root)
+
+| Function        | Arguments  | Added in Jace| Description | More Information |
+| ------------- |-------------| -----|----|----|
+| sin | sin(A1)| v0.8 | Sine  | http://en.wikipedia.org/wiki/Sine |
+| cos | cos(A1)| v0.8 | Cosine| http://en.wikipedia.org/wiki/Trigonometric_functions |
+| asin| asin(A1)| v0.8 | Arcsine| http://en.wikipedia.org/wiki/Inverse_trigonometric_functions|
+| acos| acos(A1)| v0.8 | Arccosine| http://en.wikipedia.org/wiki/Inverse_trigonometric_functions|
+| tan| tan(A1)| v0.8 | Tangent| http://en.wikipedia.org/wiki/Trigonometric_functions |
+| cot| cot(A1)| v0.8 | Cotangent| http://en.wikipedia.org/wiki/Trigonometric_functions |
+| atan| atan(A1)| v0.8 | Arctangent| http://en.wikipedia.org/wiki/Inverse_trigonometric_functions |
+| acot| acot(A1)| v0.8 | Arccotangent| http://en.wikipedia.org/wiki/Inverse_trigonometric_functions |
+| loge| loge(A1)| v0.8 | Natural Logarithm | http://en.wikipedia.org/wiki/Logarithm |
+| log10| log10(A1)| v0.8 | Common Logarithm | http://en.wikipedia.org/wiki/Logarithm |
+| logn| logn(A1, A2)| v0.8 | Logarithm | http://en.wikipedia.org/wiki/Logarithm |
+| sqrt| sqrt(A1)| v0.8 | Square Root| http://en.wikipedia.org/wiki/Square_root|
+| if| if(A1, A2, A3)| v0.8 | If Function| IF A1 IS true THEN A2 ELSE A3|
+
 * if
 
 ### Examples
