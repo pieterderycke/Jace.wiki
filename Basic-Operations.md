@@ -28,3 +28,13 @@ variables.Add("var1", 2);
 
 double result = engine.Calculate("5 % (2 + var1)", variables );
 ```
+
+**Scientific Notation:**
+```csharp
+CalculationEngine engine = new CalculationEngine();
+
+Dictionary<string, double> variables = new Dictionary<string, double>();
+variables.Add("var1", 2);
+
+double result = engine.Calculate("var1 + 2E-3)", variables );
+```
