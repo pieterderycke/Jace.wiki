@@ -15,8 +15,10 @@ The following mathematical functions are out of the box supported by Jace.NET:
 | logn| logn(A1, A2)| v0.8 | Logarithm | http://en.wikipedia.org/wiki/Logarithm |
 | sqrt| sqrt(A1)| v0.8 | Square Root| http://en.wikipedia.org/wiki/Square_root|
 | if| if(A1, A2, A3)| v0.8 | If Function| IF A1 IS true THEN A2 ELSE A3|
-
-* if
+| max| max(A1, ..., An)||Maximum||
+| min| min(A1, ..., An)||Minimum||
+| avg| avg(A1, ..., An)||Average||
+| median| median(A1, ..., An)||Median||
 
 ### Examples
 **Calculating the sine of 90:**
