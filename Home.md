@@ -1,5 +1,6 @@
 ### Introduction
 * [[Getting Started|Getting Started]]
+* [[Compile Time Constants|Compile Time Constants]]
 
 ### Operations
 * [[Basic Operations|Basic Operations]]
