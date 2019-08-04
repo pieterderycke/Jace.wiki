@@ -3,7 +3,7 @@ Variables as defined in a formula can be replaced by a constant value at compile
 **Option 1:** Replacing the variables by constants using a dictionary:
 ```csharp
 CalculationEngine engine = new CalculationEngine();
-Func<Dictionary<string, double>, double> formula = engine.Build("a + b", new Dictionary<string, double>{{"b", 1.0}});
+var formula = engine.Build("a + b", new Dictionary<string, double>{{"b", 1.0}});
 
 // result will be 4.0
 double result = formula(new Dictionary<string, double>{{"a", 3.0 }});
