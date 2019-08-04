@@ -1,2 +1,12 @@
-Variables as defined in a formula can be replaced by a constant value at compile time. This feature is useful in case the formula needs to be executed many times, in this case the dynamic compiler can optimize the generated MSIL compared to using a variable and providing the value at execution time.
+Variables as defined in a formula can be replaced by a constant value at compile time. This feature is useful in case that a number of the parameters don't frequently change and that the formula needs to be executed many times. In this case, you replace a number of the parameters by compile constants: this allows the dynamic compiler to optimize the generated MSIL compared to using a variable and providing the value at execution time.
 
+```csharp
+Func<double, double> formula = (Func<double, double>)engine.Formula("a + b")
+    .Parameter("a", DataType.FloatingPoint)
+    .Constant("b", 1)
+    .Result(DataType.FloatingPoint)
+    .Build();
+
+// result will be 4.0
+double result = formula(3.0);
+```
