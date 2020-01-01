@@ -20,6 +20,7 @@ The following mathematical functions are out of the box supported by Jace.NET:
 | avg| avg(A1, ..., An)|v0.9.1|Average||
 | median| median(A1, ..., An)|v0.9.1|Median||
 | round| round(A1)|v0.9.2|Round||
+| random| random()|v1.0|Random|Generate a random double value between 0.0 and 1.0|
 
 ### Examples
 **Calculating the sine of 90:**
